@@ -10,7 +10,7 @@ this is where i build in public: small tools to read logs, catch weird behavior 
 
 ```text
 currently
-  → building a log analyzer that flags brute-force attempts (bash → python)
+  → building a brute-force detector for ssh logs
   → learning python, one ugly script at a time
   → taking notes on everything in obsidian
 
