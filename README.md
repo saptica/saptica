@@ -1,16 +1,22 @@
-## Hi there 👋
+<p align="center">
+  <img src="./banner.gif" alt="saptica" width="100%">
+</p>
 
-<!--
-**saptica/saptica** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+hey, i'm **saptica** — João Victor, from São José dos Campos, Brazil.
 
-Here are some ideas to get you started:
+i started in IT on a support desk, fixing broken caches, DNS records and expiring certificates. now i work in security engineering and i'm slowly finishing a CS degree.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+this is where i build in public: small tools to read logs, catch weird behavior and understand how systems break.
+
+```text
+currently
+  → building a log analyzer that flags brute-force attempts (bash → python)
+  → learning python, one ugly script at a time
+  → taking notes on everything in obsidian
+
+speaks   portuguese · english · español
+```
+
+<a href="https://www.linkedin.com/in/jv-saptica"><img src="https://img.shields.io/badge/linkedin-jv--saptica-0d1117?style=flat-square&logo=linkedin&logoColor=ff5a9e" alt="linkedin"></a>
+
+<sub>banner art: <a href="https://opengameart.org/content/warped-city">Warped City</a> by ansimuz (CC0)</sub>
